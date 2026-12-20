@@ -1,0 +1,90 @@
+{
+  "name": "Willwixgram Official Catalog",
+  "version": 1,
+  "updatedAt": "2026-12-20T08:56:25.908Z",
+  "plugins": [
+    {
+      "id": "auto-signature",
+      "name": "Auto Signature & Prefix",
+      "version": "1.0.0",
+      "author": "willwix",
+      "description": "Автоматический префикс или подпись к исходящим сообщениям (настраивается внутри плагина)",
+      "category": "utility",
+      "tags": [
+        "signature",
+        "prefix",
+        "chat"
+      ],
+      "minClientVersion": "1.0.0",
+      "downloadUrl": "auto-signature.wwgplugin",
+      "sha256": "4802090e3a58de72936672071c611ea2e4aa417ad79df391376ee2780f8a7edb",
+      "sizeBytes": 1204
+    },
+    {
+      "id": "extera-style-ping",
+      "name": "Extera-Style Ping & Tag (Python)",
+      "version": "1.0.0",
+      "author": "willwix",
+      "description": "Пример Python-плагина в формате exteraGram: /ping и автотег сообщений",
+      "category": "python",
+      "tags": [
+        "python",
+        "exteragram"
+      ],
+      "minClientVersion": "1.0.0",
+      "downloadUrl": "extera-demo.plugin",
+      "sha256": "cfcf37df0b57a682bce5caaf722b557ebc9da09d29a452453ae5a6137849465b",
+      "sizeBytes": 1510
+    },
+    {
+      "id": "quick-commands",
+      "name": "Quick Commands",
+      "version": "1.0.0",
+      "author": "willwix",
+      "description": "Быстрые слэш-команды в любом чате: /shrug, /lenny, /flip, /time, /date, /clap",
+      "category": "chat",
+      "tags": [
+        "commands",
+        "chat",
+        "fun"
+      ],
+      "minClientVersion": "1.0.0",
+      "downloadUrl": "quick-commands.wwgplugin",
+      "sha256": "b69d97a17748c50d4b996f9c51a1a08fa64d778fd88506ab1483fbbfade63c67",
+      "sizeBytes": 1010
+    },
+    {
+      "id": "quick-templates",
+      "name": "Quick Reply Templates",
+      "version": "1.0.0",
+      "author": "willwix",
+      "description": "Настраиваемые быстрые шаблоны ответов (/brb, /site, /busy) — редактируй тексты в настройках плагина",
+      "category": "utility",
+      "tags": [
+        "templates",
+        "productivity"
+      ],
+      "minClientVersion": "1.0.0",
+      "downloadUrl": "quick-templates.wwgplugin",
+      "sha256": "4c574bed808f2eb1a3b7a9cc1f3e13786be8ad4caf49bfdb66b016bfa5805745",
+      "sizeBytes": 1090
+    },
+    {
+      "id": "text-styler",
+      "name": "Text Styler",
+      "version": "1.0.0",
+      "author": "willwix",
+      "description": "Стилизация текста на лету: /mock (ЗаБоРчИк), /wide (ｆｕｌｌｗｉｄｔｈ), /rev (реверс), /upper",
+      "category": "fun",
+      "tags": [
+        "text",
+        "style",
+        "fun"
+      ],
+      "minClientVersion": "1.0.0",
+      "downloadUrl": "text-styler.wwgplugin",
+      "sha256": "4e3bfa222d4c8f470c8d1d532bbb6d06dfde7ef92c5f3f6808b7440e6b6aafd6",
+      "sizeBytes": 1243
+    }
+  ]
+}

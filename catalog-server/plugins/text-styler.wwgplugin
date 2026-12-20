@@ -1,0 +1,24 @@
+{
+  "id": "text-styler",
+  "name": "Text Styler",
+  "version": "1.0.0",
+  "author": "willwix",
+  "description": "Стилизация текста на лету: /mock (ЗаБоРчИк), /wide (ｆｕｌｌｗｉｄｔｈ), /rev (реверс), /upper",
+  "category": "fun",
+  "tags": ["text", "style", "fun"],
+  "settings": [
+    { "type": "header", "label": "Глобальные режимы" },
+    { "type": "switch", "key": "always_wide", "label": "Всегда писать ш и р о к и м шрифтом", "description": "Автоматически переводит все исходящие сообщения в fullwidth.", "default": false },
+    { "type": "switch", "key": "always_mock", "label": "Всегда писать ЗаБоРчИкОм", "default": false }
+  ],
+  "commands": [
+    { "trigger": "/mock", "transform": "mock", "template": "{args}" },
+    { "trigger": "/wide", "transform": "wide", "template": "{args}" },
+    { "trigger": "/rev", "transform": "reverse", "template": "{args}" },
+    { "trigger": "/upper", "transform": "upper", "template": "{args}" }
+  ],
+  "transforms": [
+    { "enabledSettingKey": "always_wide", "mode": "wide" },
+    { "enabledSettingKey": "always_mock", "mode": "mock" }
+  ]
+}

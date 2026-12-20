@@ -1,0 +1,22 @@
+{
+  "id": "auto-signature",
+  "name": "Auto Signature & Prefix",
+  "version": "1.0.0",
+  "author": "willwix",
+  "description": "Автоматический префикс или подпись к исходящим сообщениям (настраивается внутри плагина)",
+  "category": "utility",
+  "tags": ["signature", "prefix", "chat"],
+  "settings": [
+    { "type": "header", "label": "Подпись сообщений" },
+    { "type": "switch", "key": "enable_prefix", "label": "Добавлять префикс перед текстом", "default": false },
+    { "type": "input", "key": "prefix_text", "label": "Текст префикса", "default": "[Willwix] " },
+    { "type": "divider" },
+    { "type": "switch", "key": "enable_suffix", "label": "Добавлять подпись в конец", "default": false },
+    { "type": "input", "key": "suffix_text", "label": "Текст подписи", "default": " ⚡" }
+  ],
+  "commands": [],
+  "transforms": [
+    { "enabledSettingKey": "enable_prefix", "mode": "prefix", "value": "{setting:prefix_text}" },
+    { "enabledSettingKey": "enable_suffix", "mode": "suffix", "value": "{setting:suffix_text}" }
+  ]
+}

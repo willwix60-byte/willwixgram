@@ -1,0 +1,40 @@
+__id__ = "extera-style-ping"
+__name__ = "Extera-Style Ping & Tag (Python)"
+__description__ = "Пример Python-плагина в формате exteraGram: /ping и автотег сообщений"
+__author__ = "willwix"
+__version__ = "1.0.0"
+__min_version__ = "1.0.0"
+
+from base_plugin import BasePlugin, HookResult, HookStrategy
+from ui.settings import Header, Switch, Input
+
+
+class ExteraPingPlugin(BasePlugin):
+    def create_settings(self):
+        return [
+            Header("Настройки Python-плагина"),
+            Switch(
+                key="add_tag",
+                text="Добавлять тег Willwixgram",
+                default=False,
+                subtext="Работает через встроенный Python-мост Willwixgram",
+            ),
+            Input(
+                key="tag_text",
+                text="Тег",
+                default="#willwix",
+            ),
+        ]
+
+    def on_send_message_hook(self, account, params):
+        msg = params.get("message", "")
+        if msg.strip() == "/ping":
+            return HookResult(
+                strategy=HookStrategy.CANCEL,
+                toast="Pong from Python BasePlugin! 🐍",
+            )
+        if self.get_setting("add_tag", False):
+            tag = self.get_setting("tag_text", "#willwix")
+            params["message"] = f"{msg} {tag}".strip()
+            return HookResult(strategy=HookStrategy.MODIFY, params=params)
+        return HookResult(strategy=HookStrategy.DEFAULT)

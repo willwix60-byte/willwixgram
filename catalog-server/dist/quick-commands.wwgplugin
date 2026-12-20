@@ -1,0 +1,22 @@
+{
+  "id": "quick-commands",
+  "name": "Quick Commands",
+  "version": "1.0.0",
+  "author": "willwix",
+  "description": "Быстрые слэш-команды в любом чате: /shrug, /lenny, /flip, /time, /date, /clap",
+  "category": "chat",
+  "tags": ["commands", "chat", "fun"],
+  "settings": [
+    { "type": "header", "label": "Настройки быстрых команд" },
+    { "type": "text", "label": "Введи /shrug текст, /lenny, /flip, /time, /date или /clap слова в любом чате." }
+  ],
+  "commands": [
+    { "trigger": "/shrug", "template": "{args} ¯\\_(ツ)_/¯" },
+    { "trigger": "/lenny", "template": "{args} ( ͡° ͜ʖ ͡°)" },
+    { "trigger": "/flip", "template": "{args} (╯°□°)╯︵ ┻━┻" },
+    { "trigger": "/unflip", "template": "{args} ┬─┬ノ( º _ ºノ)" },
+    { "trigger": "/time", "template": "🕒 {time} ({date}) {args}" },
+    { "trigger": "/clap", "transform": "clap", "template": "{args}" }
+  ],
+  "transforms": []
+}

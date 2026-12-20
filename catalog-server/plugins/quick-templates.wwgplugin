@@ -1,0 +1,21 @@
+{
+  "id": "quick-templates",
+  "name": "Quick Reply Templates",
+  "version": "1.0.0",
+  "author": "willwix",
+  "description": "Настраиваемые быстрые шаблоны ответов (/brb, /site, /busy) — редактируй тексты в настройках плагина",
+  "category": "utility",
+  "tags": ["templates", "productivity"],
+  "settings": [
+    { "type": "header", "label": "Твои шаблоны" },
+    { "type": "input", "key": "tpl_brb", "label": "Текст для /brb", "default": "Отошёл на 5 минут, скоро вернусь!" },
+    { "type": "input", "key": "tpl_ok", "label": "Текст для /ok", "default": "Принял, сделаю!" },
+    { "type": "input", "key": "tpl_busy", "label": "Текст для /busy", "default": "Сейчас занят, отвечу чуть позже." }
+  ],
+  "commands": [
+    { "trigger": "/brb", "template": "{setting:tpl_brb}" },
+    { "trigger": "/ok", "template": "{setting:tpl_ok}" },
+    { "trigger": "/busy", "template": "{setting:tpl_busy}" }
+  ],
+  "transforms": []
+}
